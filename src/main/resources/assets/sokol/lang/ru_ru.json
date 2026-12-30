@@ -1,0 +1,16 @@
+{
+ "category.sokol": "Костюм Сокол",
+ "key.sokol.0": "Руки",
+ "key.sokol.1": "Ноги",
+ "key.sokol.2": "Туловище",
+ "key.sokol.3": "Весь костюм",
+ "key.sokol.4": "Снять",
+ "key.sokol.5": "Луч",
+ "key.sokol.6": "Полёт",
+ "item.sokol.helmet": "Шлем «Сокол»",
+ "item.sokol.chest": "Нагрудник «Сокол»",
+ "item.sokol.arms": "Наручи «Сокол»",
+ "item.sokol.torso": "Корпус «Сокол»",
+ "item.sokol.legs": "Поножи «Сокол»",
+ "item.sokol.boots": "Ботинки «Сокол»"
+}

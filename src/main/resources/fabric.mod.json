@@ -1,0 +1,19 @@
+{
+ "schemaVersion": 1,
+ "id": "sokol",
+ "version": "1.0.0",
+ "name": "Sokol Armor",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "sokol.Sokol"
+  ],
+  "client": [
+   "sokol.SokolClient"
+  ]
+ },
+ "depends": {
+  "minecraft": "1.21.1",
+  "fabric-api": "*"
+ }
+}
